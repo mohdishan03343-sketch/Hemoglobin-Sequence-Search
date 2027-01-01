@@ -1,0 +1,6 @@
+rank,hit,organism,protein,score,identity_pct,interpretation,source
+1,2HHB_1,Homo sapiens,Hemoglobin alpha,282,100.00,All 141 residues match in a different PDB entry. This confirms the known alpha-chain label but adds no independent species evidence.,https://www.rcsb.org/structure/2HHB
+2,1HDA_1,Bos taurus,Hemoglobin alpha,231,87.94,124 of 141 positions match without gaps. This is the closest nonhuman sequence in this set.,https://www.rcsb.org/structure/1HDA
+3,2DHB_1,Equus caballus,Hemoglobin alpha,228,87.23,123 positions match without gaps. One fewer match than the cattle sequence explains the three-point score difference.,https://www.rcsb.org/structure/2DHB
+4,1A4F_1,Anser indicus,Hemoglobin alpha,150,68.79,The goose alpha chain matches at 97 positions. It still outranks every beta chain despite the difference in species.,https://www.rcsb.org/structure/1A4F
+5,2HHB_2,Homo sapiens,Hemoglobin beta,35,43.24,The best beta chain has nine gap columns and 64 matches. Sharing the query species alone does not make it the closest sequence.,https://www.rcsb.org/structure/2HHB
